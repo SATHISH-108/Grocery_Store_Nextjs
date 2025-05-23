@@ -1,0 +1,3 @@
+export { default as AddProduct } from "./AddProduct";
+export { default as AdminSidebar } from "./AdminSidebar";
+export { default as AllProducts } from "./allproducts/page";

@@ -1,0 +1,5 @@
+export const PROMO_CODES = {
+  SATHISH10: 10,
+  SATHISH20: 20,
+  SATHISH30: 30,
+};

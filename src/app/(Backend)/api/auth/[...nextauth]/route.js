@@ -73,7 +73,7 @@ export const {
       }
       console.log("account_jwt", account);
       //       account_jwt {
-      //   access_token: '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', token_type: 'bearer', scope: 'read:user,user:email',
+      //    token_type: 'bearer', scope: 'read:user,user:email',
       //   provider: 'github', type: 'oauth', providerAccountId: '135227330' }
 
       return token;
@@ -106,7 +106,7 @@ export const {
       return session;
     },
   },
-  secret: process.env.SECRET_KEY,
+  // secret: process.env.SECRET_KEY,
   pages: {
     signIn: "/login",
   },

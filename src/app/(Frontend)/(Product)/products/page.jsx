@@ -84,7 +84,7 @@ const products = () => {
           <div className="flex items-center justify-center gap-5 flex-wrap mb-4">
             <button
               onClick={() => setSelectedCategory("all")}
-              className={`px-4 py-2 rounded-md border ${
+              className={`px-4 py-2 rounded-md border cursor-pointer ${
                 selectedCategory === "all"
                   ? "bg-blue-600 text-white"
                   : "bg-gray-100"
@@ -97,7 +97,7 @@ const products = () => {
               <button
                 key={category}
                 onClick={() => setSelectedCategory(category)}
-                className={`px-4 py-2 rounded-md border capitalize ${
+                className={`px-4 py-2 rounded-md border capitalize cursor-pointer ${
                   selectedCategory === category
                     ? "bg-blue-600 text-white"
                     : "bg-gray-100"
